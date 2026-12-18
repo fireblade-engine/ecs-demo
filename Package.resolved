@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/fireblade-engine/ecs.git",
       "state" : {
-        "revision" : "feeda37023edc10c7accd91997736022ef705e5f",
-        "version" : "2.0.0"
+        "revision" : "bd0d275a1d261b30e3b9b09e624ca8128b690a14",
+        "version" : "2.1.0"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/fireblade-engine/math.git",
       "state" : {
-        "revision" : "dde3d2bc30bd63f638fd07fbe362833568165801",
-        "version" : "1.5.0"
+        "revision" : "f0525c598f62f1634238b8977cf457cc681dfc20",
+        "version" : "1.6.0"
       }
     },
     {
