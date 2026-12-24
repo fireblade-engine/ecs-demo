@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/fireblade-engine/ecs.git",
       "state" : {
-        "revision" : "bd0d275a1d261b30e3b9b09e624ca8128b690a14",
-        "version" : "2.1.0"
+        "revision" : "86f6259c2fd0784a5f0d10ba29f7db4d72c6ba22",
+        "version" : "2.1.3"
       }
     },
     {
