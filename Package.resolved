@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/fireblade-engine/math.git",
       "state" : {
-        "revision" : "1e7bd0a3181fed5c623eb4bddf39915c29b0e87f",
-        "version" : "1.6.1"
+        "revision" : "0bb69c58271ccc845028bb127e93c9435b9b9c43",
+        "version" : "1.6.2"
       }
     },
     {
